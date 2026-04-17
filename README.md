@@ -1,1 +1,1 @@
-my first practice project
+My project
